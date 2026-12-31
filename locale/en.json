@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "New Year fireworks",
+    "description": "Raises golden fireworks across the DSH interface every year when the clock strikes Jan 1 00:00 (local time), then the whale writes 2026 (struck out) -> 2027. Click the screen to let a firework go early.",
+    "detail": "docs/DETAIL.md"
+  }
+}
